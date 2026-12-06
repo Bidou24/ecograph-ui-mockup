@@ -3,6 +3,10 @@
 UI concept for the AI Startup Studio project (attacker vs defender game on plant–pollinator networks).
 Live, clickable version: https://claude.ai/artifact/HtSphA73ReJMgbDMamdeSr
 
+## Run the battle demo in a browser
+
+`index.html` is a standalone version of the battle screen. Download it and open it in any browser (Chrome, Firefox, Safari, Edge). No installation and no server needed. The game logic (cascade rule, best attacker response, minimax over the shield options) runs live in the page, so choosing a different card really changes the attacker's answer.
+
 ## Screens
 
 | File | Screen |
